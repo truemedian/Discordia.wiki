@@ -23,7 +23,7 @@ description
 > |------|------|
 > | k    | *    |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :iter(  )
 > Returns an iterator that returns all contained objects. The order of the objects is not guaranteed.
@@ -39,7 +39,7 @@ description
 > |------|----------|
 > | fn   | function |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :findAll( **fn** )
 > Returns an iterator that returns all objects that satisfy a predicate.
@@ -62,7 +62,7 @@ description
 ## :random(  )
 > Returns a random object that is contained in the iterable.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :count( **fn** )
 > Returns the amount of objects that satisfy a predicate.

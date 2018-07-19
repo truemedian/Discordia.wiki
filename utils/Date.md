@@ -30,7 +30,8 @@ Represents a single moment in time and provides utilities for converting to and 
 # Static Methods
 ## .parseISO( **str** )
 > Converts an ISO 8601 string into a Unix time in seconds. For compatibility with Discord's timestamp format, microseconds are also provided as a second return value.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -38,7 +39,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .parseHeader( **str** )
 > Converts an RFC 2822 string (an HTTP Date header) into a Unix time in seconds.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -46,7 +48,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .parseSnowflake( **str** )
 > Converts a Discord/Twitter Snowflake ID into a Unix time in seconds. Additional decimal points may be present, though only the first 3 (milliseconds) should be considered accurate.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -54,7 +57,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .parseTable( **str** )
 > Interprets a Lua date table as a local time and converts it to a Unix time in seconds. Equivalent to `os.time(tbl)`.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -62,7 +66,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .parseTableUTC( **str** )
 > Interprets a Lua date table as a UTC time and converts it to a Unix time in seconds. Equivalent to `os.time(tbl)` with a correction for UTC.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -70,7 +75,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromISO( **str** )
 > Constructs a new Date object from an ISO 8601 string. Equivalent to `Date(Date.parseISO(str))`.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -78,7 +84,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromHeader( **str** )
 > Constructs a new Date object from an RFC 2822 string. Equivalent to `Date(Date.parseHeader(str))`.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -86,7 +93,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromSnowflake( **str** )
 > Constructs a new Date object from a Discord/Twitter Snowflake ID. Equivalent to `Date(Date.parseSnowflake(id))`.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | str  | string |
 > 
@@ -94,7 +102,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromTable( **tbl** )
 > Constructs a new Date object from a Lua date table interpreted as a local time. Equivalent to `Date(Date.parseTable(tbl))`.
-> > | Name | Type  |
+> 
+> | Name | Type  |
 > |------|-------|
 > | tbl  | table |
 > 
@@ -102,7 +111,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromTableUTC( **tbl** )
 > Constructs a new Date object from a Lua date table interpreted as a UTC time. Equivalent to `Date(Date.parseTableUTC(tbl))`.
-> > | Name | Type  |
+> 
+> | Name | Type  |
 > |------|-------|
 > | tbl  | table |
 > 
@@ -110,7 +120,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromSeconds( **t** )
 > Constructs a new Date object from a Unix time in seconds.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -118,7 +129,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromMilliseconds( **t** )
 > Constructs a new Date object from a Unix time in milliseconds.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -126,7 +138,8 @@ Represents a single moment in time and provides utilities for converting to and 
 
 ## .fromMicroseconds( **t** )
 > Constructs a new Date object from a Unix time in microseconds.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 

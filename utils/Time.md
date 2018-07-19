@@ -22,7 +22,8 @@ Represents a length of time and provides utilities for converting to and from di
 # Static Methods
 ## .fromWeeks( **t** )
 > Constructs a new Time object from a value interpreted as weeks, where a week is equal to 7 days.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -30,7 +31,8 @@ Represents a length of time and provides utilities for converting to and from di
 
 ## .fromDays( **t** )
 > Constructs a new Time object from a value interpreted as days, where a day is equal to 24 hours.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -38,7 +40,8 @@ Represents a length of time and provides utilities for converting to and from di
 
 ## .fromHours( **t** )
 > Constructs a new Time object from a value interpreted as hours, where an hour is equal to 60 minutes.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -46,7 +49,8 @@ Represents a length of time and provides utilities for converting to and from di
 
 ## .fromMinutes( **t** )
 > Constructs a new Time object from a value interpreted as minutes, where a minute is equal to 60 seconds.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -54,7 +58,8 @@ Represents a length of time and provides utilities for converting to and from di
 
 ## .fromSeconds( **t** )
 > Constructs a new Time object from a value interpreted as seconds, where a second is equal to 1000 milliseconds.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -62,7 +67,8 @@ Represents a length of time and provides utilities for converting to and from di
 
 ## .fromMilliseconds( **t** )
 > Constructs a new Time object from a value interpreted as milliseconds, the base unit represented.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | t    | number |
 > 
@@ -70,7 +76,8 @@ Represents a length of time and provides utilities for converting to and from di
 
 ## .fromTable( **t** )
 > Constructs a new Time object from a table of time values where the keys are defined in the constructors above (eg: `weeks`, `days`, `hours`).
-> > | Name | Type  |
+> 
+> | Name | Type  |
 > |------|-------|
 > | t    | table |
 > 

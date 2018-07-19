@@ -34,7 +34,7 @@ Represents an entry made into a guild's audit log.
 ## :getTarget(  )
 > Gets the target object of the affected entity. The returned object can be:  - [[Guild]]  - [[GuildChannel]]  - [[User]]  - [[Member]]  - [[Role]]  - [[Webhook]]  - [[Emoji]]  - nil
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :getUser(  )
 > Gets the user who performed the changes.

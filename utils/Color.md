@@ -25,7 +25,8 @@ Wrapper for 24-bit colors packed as a decimal value. See the static constructors
 # Static Methods
 ## .fromHex( **hex** )
 > Constructs a new Color object from a hexadecimal string. The string may or may not be prefixed by `#`; all other characters are interpreted as a hex string.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | hex  | string |
 > 
@@ -33,7 +34,8 @@ Wrapper for 24-bit colors packed as a decimal value. See the static constructors
 
 ## .fromRGB( **r**, **g**, **b** )
 > Constructs a new Color object from RGB color values. Values are allowed to overflow, though one component will not overflow to the next component.
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | r    | number |
 > | g    | number |
@@ -43,7 +45,8 @@ Wrapper for 24-bit colors packed as a decimal value. See the static constructors
 
 ## .fromHSV( **h**, **s**, **v** )
 > Constructs a new Color object from HSV color values. Hue is allowed to overflow while saturation and value are clamped to [0, 1].
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | h    | number |
 > | s    | number |
@@ -53,7 +56,8 @@ Wrapper for 24-bit colors packed as a decimal value. See the static constructors
 
 ## .fromHSL( **h**, **s**, **l** )
 > Constructs a new Color object from HSL color values. Hue is allowed to overflow while saturation and lightness are clamped to [0, 1].
-> > | Name | Type   |
+> 
+> | Name | Type   |
 > |------|--------|
 > | h    | number |
 > | s    | number |

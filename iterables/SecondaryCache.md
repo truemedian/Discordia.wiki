@@ -23,7 +23,7 @@ Iterable class that wraps another cache. Objects added to or removed from a seco
 > |------|------|
 > | k    | *    |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :iter(  )
 > Returns an iterator that returns all contained objects. The order of the objects is not guaranteed.
@@ -39,7 +39,7 @@ Iterable class that wraps another cache. Objects added to or removed from a seco
 > |------|----------|
 > | fn   | function |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :findAll( **fn** )
 > Returns an iterator that returns all objects that satisfy a predicate.
@@ -62,7 +62,7 @@ Iterable class that wraps another cache. Objects added to or removed from a seco
 ## :random(  )
 > Returns a random object that is contained in the iterable.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :count( **fn** )
 > Returns the amount of objects that satisfy a predicate.

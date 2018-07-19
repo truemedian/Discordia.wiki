@@ -37,22 +37,22 @@ An implementation of a double-ended queue.
 ## :popLeft(  )
 > Removes and returns a value from the left side of the deque.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :popRight(  )
 > Removes and returns a value from the right side of the deque.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :peekLeft(  )
 > Returns the value at the left side of the deque without removing it.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :peekRight(  )
 > Returns the value at the right side of the deque without removing it.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :iter(  )
 > Iterates over the deque from left to right.

@@ -18,7 +18,7 @@ Abstract base class that defines the base methods and/or properties for a genera
 > |------|------|
 > | k    | *    |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :find( **fn** )
 > Returns the first object that satisfies a predicate.
@@ -27,7 +27,7 @@ Abstract base class that defines the base methods and/or properties for a genera
 > |------|----------|
 > | fn   | function |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :findAll( **fn** )
 > Returns an iterator that returns all objects that satisfy a predicate.
@@ -50,7 +50,7 @@ Abstract base class that defines the base methods and/or properties for a genera
 ## :random(  )
 > Returns a random object that is contained in the iterable.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :count( **fn** )
 > Returns the amount of objects that satisfy a predicate.

@@ -27,7 +27,7 @@ Extends the functionality of a regular cache by making use of weak references to
 > |------|------|
 > | k    | *    |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :find( **fn** )
 > Returns the first object that satisfies a predicate.
@@ -36,7 +36,7 @@ Extends the functionality of a regular cache by making use of weak references to
 > |------|----------|
 > | fn   | function |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :findAll( **fn** )
 > Returns an iterator that returns all objects that satisfy a predicate.
@@ -59,7 +59,7 @@ Extends the functionality of a regular cache by making use of weak references to
 ## :random(  )
 > Returns a random object that is contained in the iterable.
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :count( **fn** )
 > Returns the amount of objects that satisfy a predicate.

@@ -34,7 +34,7 @@ Iterable class that contains objects in a constant, ordered fashion, although th
 > |------|------|
 > | k    | *    |
 > 
-> **Returns: ***
+> **Returns: \***
 
 ## :find( **fn** )
 > Returns the first object that satisfies a predicate.

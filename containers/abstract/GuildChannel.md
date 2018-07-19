@@ -19,14 +19,18 @@ Abstract base class that defines the base methods and/or properties for all Disc
 > [guild](#guild)  
 > [category](#category)  
 > 
-> **Inherited from [[Channel]]**  
-> [type](#type)  
-> [mentionString](#mentionstring)  
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
 > 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
 > [timestamp](#timestamp)  
+> 
+> **Inherited from [[Channel]]**  
+> [type](#type)  
+> [mentionString](#mentionstring)  
 
 # Methods
 ## :setName( **name** )
@@ -120,19 +124,18 @@ overwrite that may exist, but is not cached, use `GuildChannel:getPermissionOver
 > 
 > **Type: GuildCategoryChannel|nil**
 
-### **Inherited from [[Channel]]**  
+### **Inherited from [[Container]]**  
 
-## .type
-> The channel type. See the `channelType` enumeration for a human-readable
-representation.
+## .client
+> A shortcut to the client object to which this container is visible.
 > 
-> **Type: number**
+> **Type: Client**
 
-## .mentionString
-> A string that, when included in a message content, may resolve as a link to
-a channel in the official Discord client.
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
 > 
-> **Type: string**
+> **Type: Container|Client**
 
 ### **Inherited from [[Snowflake]]**  
 
@@ -154,6 +157,20 @@ considered accurate.
 an ISO 8601 string plus microseconds when available.
 
 Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
+> 
+> **Type: string**
+
+### **Inherited from [[Channel]]**  
+
+## .type
+> The channel type. See the `channelType` enumeration for a human-readable
+representation.
+> 
+> **Type: number**
+
+## .mentionString
+> A string that, when included in a message content, may resolve as a link to
+a channel in the official Discord client.
 > 
 > **Type: string**
 

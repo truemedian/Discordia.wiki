@@ -4,10 +4,6 @@ Extends the functionality of a regular cache by making use of weak references to
 
 #### Methods
 > 
-> **Inherited from [[Cache]]**  
-> [get](#get-k-)  
-> [iter](#iter--)  
-> 
 > **Inherited from [[Iterable]]**  
 > [get](#get-k-)  
 > [find](#find-fn-)  
@@ -17,24 +13,11 @@ Extends the functionality of a regular cache by making use of weak references to
 > [count](#count-fn-)  
 > [toArray](#toarray--sortby---fn--)  
 > [select](#select--)  
+> 
+> **Inherited from [[Cache]]**  
+> [iter](#iter--)  
 
 # Methods
-### **Inherited from [[Cache]]**  
-
-## :get( **k** )
-> Returns an individual object by key, where the key should match the result of calling `__hash` on the contained objects. Unlike the default version, this method operates with O(1) complexity.
-> 
-> | Name | Type |
-> |------|------|
-> | k    | *    |
-> 
-> **Returns: ***
-
-## :iter(  )
-> Returns an iterator that returns all contained objects. The order of the objects is not guaranteed.
-> 
-> **Returns: function**
-
 ### **Inherited from [[Iterable]]**  
 
 ## :get( **k** )
@@ -105,4 +88,11 @@ Extends the functionality of a regular cache by making use of weak references to
 > | ...  | *    |
 > 
 > **Returns: table**
+
+### **Inherited from [[Cache]]**  
+
+## :iter(  )
+> Returns an iterator that returns all contained objects. The order of the objects is not guaranteed.
+> 
+> **Returns: function**
 

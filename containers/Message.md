@@ -37,6 +37,10 @@ Represents a text message sent in a Discord text channel. Messages can contain s
 > [guild](#guild)  
 > [member](#member)  
 > 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
+> 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
@@ -236,6 +240,19 @@ is not sent in a guild text channel or if the member object is not cached.
 Equivalent to `Message.guild.members:get(Message.author.id)`.
 > 
 > **Type: Member|nil**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 
 ### **Inherited from [[Snowflake]]**  
 

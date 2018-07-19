@@ -7,7 +7,6 @@ description
 > [iter](#iter--)  
 > 
 > **Inherited from [[Iterable]]**  
-> [get](#get-k-)  
 > [find](#find-fn-)  
 > [findAll](#findall-fn-)  
 > [forEach](#foreach-fn-)  
@@ -32,15 +31,6 @@ description
 > **Returns: function**
 
 ### **Inherited from [[Iterable]]**  
-
-## :get( **k** )
-> Returns an individual object by key, where the key should match the result of calling `__hash` on the contained objects. Operates with up to O(n) complexity.
-> 
-> | Name | Type |
-> |------|------|
-> | k    | *    |
-> 
-> **Returns: ***
 
 ## :find( **fn** )
 > Returns the first object that satisfies a predicate.

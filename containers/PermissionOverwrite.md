@@ -24,6 +24,10 @@ Represents an object that is used to allow or deny specific permissions for a ro
 > [allowedPermissions](#allowedpermissions)  
 > [deniedPermissions](#deniedpermissions)  
 > 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
+> 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
@@ -145,6 +149,19 @@ Represents an object that is used to allow or deny specific permissions for a ro
 > The number representing the total permissions denied by this overwrite.
 > 
 > **Type: number**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 
 ### **Inherited from [[Snowflake]]**  
 

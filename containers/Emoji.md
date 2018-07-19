@@ -19,6 +19,10 @@ Represents a custom emoji object usable in message content and reactions. Standa
 > [animated](#animated)  
 > [roles](#roles)  
 > 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
+> 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
@@ -104,6 +108,19 @@ related to integration-managed emojis. Object order is not guaranteed.
 > An iterable of roles that have access to the emoji.
 > 
 > **Type: ArrayIterable**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 
 ### **Inherited from [[Snowflake]]**  
 

@@ -20,6 +20,10 @@ Represents a handle used to send webhook messages to a guild text channel in a o
 > [defaultAvatar](#defaultavatar)  
 > [defaultAvatarURL](#defaultavatarurl)  
 > 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
+> 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
@@ -114,6 +118,19 @@ a human-readable representation. This should always be `defaultAvatar.blurple`.
 > Equivalent to the result of calling `Webhook:getDefaultAvatarURL()`.
 > 
 > **Type: string**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 
 ### **Inherited from [[Snowflake]]**  
 

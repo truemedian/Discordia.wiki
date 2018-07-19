@@ -6,6 +6,10 @@ Represents a relationship between the current user and another Discord user. Thi
 > [name](#name)  
 > [type](#type)  
 > 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
+> 
 > **Inherited from [[UserPresence]]**  
 > [status](#status)  
 > [user](#user)  
@@ -22,6 +26,19 @@ Represents a relationship between the current user and another Discord user. Thi
 human-readable representation.
 > 
 > **Type: number**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 
 ### **Inherited from [[UserPresence]]**  
 

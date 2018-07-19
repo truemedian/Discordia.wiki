@@ -30,17 +30,21 @@ Represents a Discord group channel. Essentially a private channel that may have 
 > [icon](#icon)  
 > [iconURL](#iconurl)  
 > 
-> **Inherited from [[TextChannel]]**  
-> [messages](#messages)  
-> 
-> **Inherited from [[Channel]]**  
-> [type](#type)  
-> [mentionString](#mentionstring)  
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
 > 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
 > [timestamp](#timestamp)  
+> 
+> **Inherited from [[Channel]]**  
+> [type](#type)  
+> [mentionString](#mentionstring)  
+> 
+> **Inherited from [[TextChannel]]**  
+> [messages](#messages)  
 
 # Methods
 ## :setName( **name** )
@@ -204,28 +208,18 @@ Represents a Discord group channel. Essentially a private channel that may have 
 > 
 > **Type: string|nil**
 
-### **Inherited from [[TextChannel]]**  
+### **Inherited from [[Container]]**  
 
-## .messages
-> An iterable weak cache of all messages that are visible to the client. Messages
-that are not referenced elsewhere are eventually garbage collected. To access a
-message that may exist but is not cached, use `TextChannel:getMessage`.
+## .client
+> A shortcut to the client object to which this container is visible.
 > 
-> **Type: WeakCache**
+> **Type: Client**
 
-### **Inherited from [[Channel]]**  
-
-## .type
-> The channel type. See the `channelType` enumeration for a human-readable
-representation.
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
 > 
-> **Type: number**
-
-## .mentionString
-> A string that, when included in a message content, may resolve as a link to
-a channel in the official Discord client.
-> 
-> **Type: string**
+> **Type: Container|Client**
 
 ### **Inherited from [[Snowflake]]**  
 
@@ -249,4 +243,27 @@ an ISO 8601 string plus microseconds when available.
 Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
 > 
 > **Type: string**
+
+### **Inherited from [[Channel]]**  
+
+## .type
+> The channel type. See the `channelType` enumeration for a human-readable
+representation.
+> 
+> **Type: number**
+
+## .mentionString
+> A string that, when included in a message content, may resolve as a link to
+a channel in the official Discord client.
+> 
+> **Type: string**
+
+### **Inherited from [[TextChannel]]**  
+
+## .messages
+> An iterable weak cache of all messages that are visible to the client. Messages
+that are not referenced elsewhere are eventually garbage collected. To access a
+message that may exist but is not cached, use `TextChannel:getMessage`.
+> 
+> **Type: WeakCache**
 

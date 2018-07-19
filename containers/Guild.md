@@ -71,14 +71,14 @@ Represents a Discord guild (or server). Guilds are a collection of members, chan
 > [voiceChannels](#voicechannels)  
 > [categories](#categories)  
 > 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
+> 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
 > [timestamp](#timestamp)  
-> 
-> **Inherited from [[Container]]**  
-> [client](#client)  
-> [parent](#parent)  
 
 # Methods
 ## :requestMembers(  )
@@ -534,6 +534,19 @@ may exist, but is not cached, use `Guild:getMember`.
 > 
 > **Type: Cache**
 
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
+
 ### **Inherited from [[Snowflake]]**  
 
 ## .id
@@ -556,17 +569,4 @@ an ISO 8601 string plus microseconds when available.
 Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
 > 
 > **Type: string**
-
-### **Inherited from [[Container]]**  
-
-## .client
-> A shortcut to the client object to which this container is visible.
-> 
-> **Type: Client**
-
-## .parent
-> The parent object of to which this container is a child. For example, the parent
-of a role is the guild in which the role exists.
-> 
-> **Type: Container|Client**
 

@@ -6,6 +6,10 @@ Abstract base class that defines the base methods and/or properties for all Disc
 > [type](#type)  
 > [mentionString](#mentionstring)  
 > 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
+> 
 > **Inherited from [[Snowflake]]**  
 > [id](#id)  
 > [createdAt](#createdat)  
@@ -23,6 +27,19 @@ representation.
 a channel in the official Discord client.
 > 
 > **Type: string**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 
 ### **Inherited from [[Snowflake]]**  
 

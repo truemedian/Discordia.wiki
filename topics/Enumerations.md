@@ -84,6 +84,14 @@ The enumerations are designed to be compatible with the Discord API. They are no
 | pendingIncoming | 3     |
 | pendingOutgoing | 4     |
 
+### activityType
+
+| name      | value |
+|-----------|-------|
+| default   | 0     |
+| streaming | 1     |
+| listening | 2     |
+
 ### gameType
 
 | name      | value |
@@ -148,6 +156,37 @@ The enumerations are designed to be compatible with the Discord API. They are no
 | manageRoles         | 0x10000000 |
 | manageWebhooks      | 0x20000000 |
 | manageEmojis        | 0x40000000 |
+
+### actionType
+
+| name                   | value      |
+|------------------------|------------|
+| guildUpdate            | 1          |
+| channelCreate          | 10         |
+| channelUpdate          | 11         |
+| channelDelete          | 12         |
+| channelOverwriteCreate | 13         |
+| channelOverwriteUpdate | 14         |
+| channelOverwriteDelete | 15         |
+| memberKick             | 20         |
+| memberPrune            | 21         |
+| memberBanAdd           | 22         |
+| memberBanRemove        | 23         |
+| memberUpdate           | 24         |
+| memberRoleUpdate       | 25         |
+| roleCreate             | 30         |
+| roleUpdate             | 31         |
+| roleDelete             | 32         |
+| inviteCreate           | 40         |
+| inviteUpdate           | 41         |
+| inviteDelete           | 42         |
+| webhookCreate          | 50         |
+| webhookUpdate          | 51         |
+| webhookDelete          | 52         |
+| emojiCreate            | 60         |
+| emojiUpdate            | 61         |
+| emojiDelete            | 62         |
+| messageDelete          | 72         |
 
 ## Other Enumerations
 

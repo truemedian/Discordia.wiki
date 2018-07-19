@@ -1,3 +1,5 @@
+**Inherits [[Member]] and [[Mouses]]**
+
 Represents a Discord guild ban. Essentially a combination of the banned user and a reason explaining the ban, if one was provided.
 
 #### Methods

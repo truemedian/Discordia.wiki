@@ -1,3 +1,5 @@
+**Inherits [[Snowflake]]**
+
 Represents a handle used to send webhook messages to a guild text channel in a one-way fashion. This class defines methods and properties for managing the webhook, not for sending messages.
 
 #### Methods
@@ -17,6 +19,11 @@ Represents a handle used to send webhook messages to a guild text channel in a o
 > [avatarURL](#avatarurl)  
 > [defaultAvatar](#defaultavatar)  
 > [defaultAvatarURL](#defaultavatarurl)  
+> 
+> **Inherited from [[Snowflake]]**  
+> [id](#id)  
+> [createdAt](#createdat)  
+> [timestamp](#timestamp)  
 
 # Methods
 ## :getAvatarURL( [ **size** ], [ **ext** ] )
@@ -105,6 +112,29 @@ a human-readable representation. This should always be `defaultAvatar.blurple`.
 
 ## .defaultAvatarURL
 > Equivalent to the result of calling `Webhook:getDefaultAvatarURL()`.
+> 
+> **Type: string**
+
+### **Inherited from [[Snowflake]]**  
+
+## .id
+> The Snowflake ID that can be used to identify the object. This is guaranteed to
+be unique except in cases where an object shares the ID of its parent.
+> 
+> **Type: string**
+
+## .createdAt
+> The Unix time in seconds at which this object was created by Discord. Additional
+decimal points may be present, though only the first 3 (milliseconds) should be
+considered accurate.
+> 
+> **Type: number**
+
+## .timestamp
+> The date and time at which this object was created by Discord, represented as
+an ISO 8601 string plus microseconds when available.
+
+Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
 > 
 > **Type: string**
 

@@ -1,3 +1,5 @@
+**Inherits [[Container]]**
+
 Represents an emoji that has been used to react to a Discord text message. Both standard and custom emojis can be used.
 
 #### Methods
@@ -14,6 +16,10 @@ Represents an emoji that has been used to react to a Discord text message. Both 
 > [me](#me)  
 > [count](#count)  
 > [message](#message)  
+> 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
 
 # Methods
 ## :getUsers( [ **limit** ] )
@@ -91,4 +97,17 @@ reaction if it is a custom emoji.
 > The message on which this reaction exists.
 > 
 > **Type: Message**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 

@@ -1,3 +1,5 @@
+**Inherits [[Snowflake]]**
+
 Represents an object that is used to allow or deny specific permissions for a role or member in a Discord guild channel.
 
 #### Methods
@@ -21,6 +23,11 @@ Represents an object that is used to allow or deny specific permissions for a ro
 > [guild](#guild)  
 > [allowedPermissions](#allowedpermissions)  
 > [deniedPermissions](#deniedpermissions)  
+> 
+> **Inherited from [[Snowflake]]**  
+> [id](#id)  
+> [createdAt](#createdat)  
+> [timestamp](#timestamp)  
 
 # Methods
 ## :delete(  )
@@ -138,4 +145,27 @@ Represents an object that is used to allow or deny specific permissions for a ro
 > The number representing the total permissions denied by this overwrite.
 > 
 > **Type: number**
+
+### **Inherited from [[Snowflake]]**  
+
+## .id
+> The Snowflake ID that can be used to identify the object. This is guaranteed to
+be unique except in cases where an object shares the ID of its parent.
+> 
+> **Type: string**
+
+## .createdAt
+> The Unix time in seconds at which this object was created by Discord. Additional
+decimal points may be present, though only the first 3 (milliseconds) should be
+considered accurate.
+> 
+> **Type: number**
+
+## .timestamp
+> The date and time at which this object was created by Discord, represented as
+an ISO 8601 string plus microseconds when available.
+
+Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
+> 
+> **Type: string**
 

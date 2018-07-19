@@ -1,3 +1,5 @@
+**Inherits [[Channel]]**
+
 Abstract base class that defines the base methods and/or properties for all Discord guild channels.
 
 #### Methods
@@ -16,6 +18,15 @@ Abstract base class that defines the base methods and/or properties for all Disc
 > [position](#position)  
 > [guild](#guild)  
 > [category](#category)  
+> 
+> **Inherited from [[Channel]]**  
+> [type](#type)  
+> [mentionString](#mentionstring)  
+> 
+> **Inherited from [[Snowflake]]**  
+> [id](#id)  
+> [createdAt](#createdat)  
+> [timestamp](#timestamp)  
 
 # Methods
 ## :setName( **name** )
@@ -108,4 +119,41 @@ overwrite that may exist, but is not cached, use `GuildChannel:getPermissionOver
 > The parent channel category that may contain this channel.
 > 
 > **Type: GuildCategoryChannel|nil**
+
+### **Inherited from [[Channel]]**  
+
+## .type
+> The channel type. See the `channelType` enumeration for a human-readable
+representation.
+> 
+> **Type: number**
+
+## .mentionString
+> A string that, when included in a message content, may resolve as a link to
+a channel in the official Discord client.
+> 
+> **Type: string**
+
+### **Inherited from [[Snowflake]]**  
+
+## .id
+> The Snowflake ID that can be used to identify the object. This is guaranteed to
+be unique except in cases where an object shares the ID of its parent.
+> 
+> **Type: string**
+
+## .createdAt
+> The Unix time in seconds at which this object was created by Discord. Additional
+decimal points may be present, though only the first 3 (milliseconds) should be
+considered accurate.
+> 
+> **Type: number**
+
+## .timestamp
+> The date and time at which this object was created by Discord, represented as
+an ISO 8601 string plus microseconds when available.
+
+Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
+> 
+> **Type: string**
 

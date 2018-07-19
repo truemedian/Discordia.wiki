@@ -1,3 +1,5 @@
+**Inherits [[Container]]**
+
 Represents an invitation to a Discord guild channel. Invites can be used to join a guild, though they are not always permanent.
 
 #### Methods
@@ -23,6 +25,10 @@ Represents an invitation to a Discord guild channel. Invites can be used to join
 > [revoked](#revoked)  
 > [approximatePresenceCount](#approximatepresencecount)  
 > [approximateMemberCount](#approximatemembercount)  
+> 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
 
 # Methods
 ## :delete(  )
@@ -134,4 +140,17 @@ accessed via `Client:getInvite`.
 > The approximate count of all members.
 > 
 > **Type: number|nil**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 

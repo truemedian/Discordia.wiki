@@ -1,8 +1,15 @@
+**Inherits [[UserPresence]]**
+
 Represents a relationship between the current user and another Discord user. This is generally either a friend or a blocked user. This class should only be relevant to user-accounts; bots cannot normally have relationships.
 
 #### Properties
 > [name](#name)  
 > [type](#type)  
+> 
+> **Inherited from [[UserPresence]]**  
+> [status](#status)  
+> [user](#user)  
+> [activity](#activity)  
 
 # Properties
 ## .name
@@ -15,4 +22,21 @@ Represents a relationship between the current user and another Discord user. Thi
 human-readable representation.
 > 
 > **Type: number**
+
+### **Inherited from [[UserPresence]]**  
+
+## .status
+> The user's online status (online, dnd, idle, offline).
+> 
+> **Type: string**
+
+## .user
+> The user that this presence represents.
+> 
+> **Type: User**
+
+## .activity
+> The Activity that this presence represents.
+> 
+> **Type: Activity**
 

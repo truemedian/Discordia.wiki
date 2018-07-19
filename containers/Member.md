@@ -1,3 +1,5 @@
+**Inherits [[UserPresence]]**
+
 Represents a Discord guild member. Though one user may be a member in more than one guild, each presence is represented by a different member object associated with that guild.
 
 #### Methods
@@ -27,6 +29,11 @@ Represents a Discord guild member. Though one user may be a member in more than 
 > [deafened](#deafened)  
 > [guild](#guild)  
 > [highestRole](#highestrole)  
+> 
+> **Inherited from [[UserPresence]]**  
+> [status](#status)  
+> [user](#user)  
+> [activity](#activity)  
 
 # Methods
 ## :getColor(  )
@@ -196,4 +203,21 @@ via presence updates lack this property.
 explicit roles, then this is equivalent to `Member.guild.defaultRole`.
 > 
 > **Type: Role**
+
+### **Inherited from [[UserPresence]]**  
+
+## .status
+> The user's online status (online, dnd, idle, offline).
+> 
+> **Type: string**
+
+## .user
+> The user that this presence represents.
+> 
+> **Type: User**
+
+## .activity
+> The Activity that this presence represents.
+> 
+> **Type: Activity**
 

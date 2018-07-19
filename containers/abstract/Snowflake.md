@@ -1,9 +1,15 @@
+**Inherits [[Container]]**
+
 Abstract base class that defines the base methods and/or properties for all Discord objects that have a Snowflake ID.
 
 #### Properties
 > [id](#id)  
 > [createdAt](#createdat)  
 > [timestamp](#timestamp)  
+> 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
 
 # Properties
 ## .id
@@ -26,4 +32,17 @@ an ISO 8601 string plus microseconds when available.
 Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
 > 
 > **Type: string**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 

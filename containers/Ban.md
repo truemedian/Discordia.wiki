@@ -1,3 +1,5 @@
+**Inherits [[Container]]**
+
 Represents a Discord guild ban. Essentially a combination of the banned user and a reason explaining the ban, if one was provided.
 
 #### Methods
@@ -7,6 +9,10 @@ Represents a Discord guild ban. Essentially a combination of the banned user and
 > [reason](#reason)  
 > [guild](#guild)  
 > [user](#user)  
+> 
+> **Inherited from [[Container]]**  
+> [client](#client)  
+> [parent](#parent)  
 
 # Methods
 ## :delete(  )
@@ -30,4 +36,17 @@ in length.
 > The user that this ban object represents.
 > 
 > **Type: User**
+
+### **Inherited from [[Container]]**  
+
+## .client
+> A shortcut to the client object to which this container is visible.
+> 
+> **Type: Client**
+
+## .parent
+> The parent object of to which this container is a child. For example, the parent
+of a role is the guild in which the role exists.
+> 
+> **Type: Container|Client**
 

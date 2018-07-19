@@ -1,3 +1,5 @@
+**Inherits [[Channel]]**
+
 Abstract base class that defines the base methods and/or properties for all Discord text channels.
 
 #### Methods
@@ -15,6 +17,15 @@ Abstract base class that defines the base methods and/or properties for all Disc
 
 #### Properties
 > [messages](#messages)  
+> 
+> **Inherited from [[Channel]]**  
+> [type](#type)  
+> [mentionString](#mentionstring)  
+> 
+> **Inherited from [[Snowflake]]**  
+> [id](#id)  
+> [createdAt](#createdat)  
+> [timestamp](#timestamp)  
 
 # Methods
 ## :getMessage( **id** )
@@ -111,4 +122,41 @@ that are not referenced elsewhere are eventually garbage collected. To access a
 message that may exist but is not cached, use `TextChannel:getMessage`.
 > 
 > **Type: WeakCache**
+
+### **Inherited from [[Channel]]**  
+
+## .type
+> The channel type. See the `channelType` enumeration for a human-readable
+representation.
+> 
+> **Type: number**
+
+## .mentionString
+> A string that, when included in a message content, may resolve as a link to
+a channel in the official Discord client.
+> 
+> **Type: string**
+
+### **Inherited from [[Snowflake]]**  
+
+## .id
+> The Snowflake ID that can be used to identify the object. This is guaranteed to
+be unique except in cases where an object shares the ID of its parent.
+> 
+> **Type: string**
+
+## .createdAt
+> The Unix time in seconds at which this object was created by Discord. Additional
+decimal points may be present, though only the first 3 (milliseconds) should be
+considered accurate.
+> 
+> **Type: number**
+
+## .timestamp
+> The date and time at which this object was created by Discord, represented as
+an ISO 8601 string plus microseconds when available.
+
+Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
+> 
+> **Type: string**
 

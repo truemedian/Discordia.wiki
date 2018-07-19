@@ -1,15 +1,35 @@
+**Inherits [[GuildChannel]]**
+
 Represents a voice channel in a Discord guild, where guild members can connect and communicate via voice chat.
 
 #### Methods
 > [setBitrate](#setbitrate-bitrate-)  
 > [setUserLimit](#setuserlimit-userlimit-)  
 > [join](#join--)  
+> [leave](#leave--)  
+> 
+> **Inherited from [[GuildChannel]]**  
+> [setName](#setname-name-)  
+> [setCategory](#setcategory-id-)  
+> [moveUp](#moveup-n-)  
+> [moveDown](#movedown-n-)  
+> [createInvite](#createinvite-payload-)  
+> [getInvites](#getinvites--)  
+> [getPermissionOverwriteFor](#getpermissionoverwritefor-obj-)  
+> [delete](#delete--)  
 
 #### Properties
 > [bitrate](#bitrate)  
 > [userLimit](#userlimit)  
 > [connectedMembers](#connectedmembers)  
 > [connection](#connection)  
+> 
+> **Inherited from [[GuildChannel]]**  
+> [permissionOverwrites](#permissionoverwrites)  
+> [name](#name)  
+> [position](#position)  
+> [guild](#guild)  
+> [category](#category)  
 
 # Methods
 ## :setBitrate( **bitrate** )
@@ -35,6 +55,77 @@ Represents a voice channel in a Discord guild, where guild members can connect a
 > 
 > **Returns: VoiceConnection**
 
+## :leave(  )
+> Leave this channel if there is an existing voice connection to it. Equivalent to GuildVoiceChannel.connection:close()
+> 
+> **Returns: **
+
+### **Inherited from [[GuildChannel]]**  
+
+## :setName( **name** )
+> Sets the channel's name. This must be between 2 and 100 characters in length.
+> 
+> | Name | Type   |
+> |------|--------|
+> | name | string |
+> 
+> **Returns: boolean**
+
+## :setCategory( **id** )
+> Sets the channel's parent category.
+> 
+> | Name | Type                  |
+> |------|-----------------------|
+> | id   | Channel ID Resolvable |
+> 
+> **Returns: boolean**
+
+## :moveUp( **n** )
+> Moves a channel up its list. The parameter `n` indicates how many spaces the channel should be moved, clamped to the highest position, with a default of 1 if it is omitted. This will also normalize the positions of all channels.
+> 
+> | Name | Type   |
+> |------|--------|
+> | n    | number |
+> 
+> **Returns: boolean**
+
+## :moveDown( **n** )
+> Moves a channel down its list. The parameter `n` indicates how many spaces the channel should be moved, clamped to the lowest position, with a default of 1 if it is omitted. This will also normalize the positions of all channels.
+> 
+> | Name | Type   |
+> |------|--------|
+> | n    | number |
+> 
+> **Returns: boolean**
+
+## :createInvite( **payload** )
+> Creates an invite to the channel. Optional payload fields are: - max_age:number time in seconds until expiration, default = 86400 (24 hours) - max_uses:number total number of uses allowed, default = 0 (unlimited) - temporary:boolean whether the invite grants temporary membership, default = false - unique:boolean whether a unique code should be guaranteed, default = false
+> 
+> | Name    | Type  |
+> |---------|-------|
+> | payload | table |
+> 
+> **Returns: Invite**
+
+## :getInvites(  )
+> Returns a newly constructed cache of all invite objects for the channel. The cache and its objects are not automatically updated via gateway events. You must call this method again to get the updated objects.
+> 
+> **Returns: Cache**
+
+## :getPermissionOverwriteFor( **obj** )
+> Returns a permission overwrite object corresponding to the provided member or role object. If a cached overwrite is not found, an empty overwrite with zero-permissions is returned instead. Therefore, this can be used to create a new overwrite when one does not exist. Note that the member or role must exist in the same guild as the channel does.
+> 
+> | Name | Type        |
+> |------|-------------|
+> | obj  | Role|Member |
+> 
+> **Returns: PermissionOverwrite**
+
+## :delete(  )
+> Permanently deletes the channel. This cannot be undone!
+> 
+> **Returns: boolean**
+
 # Properties
 ## .bitrate
 > The channel's bitrate in bits per second (bps). This should be between 8000 and
@@ -56,4 +147,32 @@ Represents a voice channel in a Discord guild, where guild members can connect a
 > The VoiceConnection for this channel if one exists.
 > 
 > **Type: VoiceConnection|nil**
+
+### **Inherited from [[GuildChannel]]**  
+
+## .permissionOverwrites
+> An iterable cache of all overwrites that exist in this channel. To access an
+overwrite that may exist, but is not cached, use `GuildChannel:getPermissionOverwriteFor`.
+> 
+> **Type: Cache**
+
+## .name
+> The name of the channel. This should be between 2 and 100 characters in length.
+> 
+> **Type: string**
+
+## .position
+> The position of the channel, where 0 is the highest.
+> 
+> **Type: number**
+
+## .guild
+> The guild in which this channel exists.
+> 
+> **Type: Guild**
+
+## .category
+> The parent channel category that may contain this channel.
+> 
+> **Type: GuildCategoryChannel|nil**
 

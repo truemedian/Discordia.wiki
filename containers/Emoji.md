@@ -1,3 +1,5 @@
+**Inherits [[Snowflake]]**
+
 Represents a custom emoji object usable in message content and reactions. Standard unicode emojis do not have a class; they are just strings.
 
 #### Methods
@@ -16,6 +18,11 @@ Represents a custom emoji object usable in message content and reactions. Standa
 > [hash](#hash)  
 > [animated](#animated)  
 > [roles](#roles)  
+> 
+> **Inherited from [[Snowflake]]**  
+> [id](#id)  
+> [createdAt](#createdat)  
+> [timestamp](#timestamp)  
 
 # Methods
 ## :setName( **name** )
@@ -97,4 +104,27 @@ related to integration-managed emojis. Object order is not guaranteed.
 > An iterable of roles that have access to the emoji.
 > 
 > **Type: ArrayIterable**
+
+### **Inherited from [[Snowflake]]**  
+
+## .id
+> The Snowflake ID that can be used to identify the object. This is guaranteed to
+be unique except in cases where an object shares the ID of its parent.
+> 
+> **Type: string**
+
+## .createdAt
+> The Unix time in seconds at which this object was created by Discord. Additional
+decimal points may be present, though only the first 3 (milliseconds) should be
+considered accurate.
+> 
+> **Type: number**
+
+## .timestamp
+> The date and time at which this object was created by Discord, represented as
+an ISO 8601 string plus microseconds when available.
+
+Equivalent to `Date.fromSnowflake(Snowflake.id):toISO()`.
+> 
+> **Type: string**
 
